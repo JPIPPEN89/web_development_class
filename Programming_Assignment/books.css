@@ -1,0 +1,41 @@
+﻿body {
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+.view {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.content {
+    text-align: center;
+}
+
+h3 {
+    font-family: 'Lucida Calligraphy';
+    color: maroon !important;
+
+
+}
+
+table {
+    margin: 0 auto;
+}
+
+.atc_div {
+    text-align: center;
+    margin-top: 2%;
+}
+
+.atc {
+    display: inline-block;
+    width: 25%; /* scales with parent */
+    max-width: 200px; /* prevents it from getting huge */
+    aspect-ratio: 3 / 1; /* maintain shape (adjust ratio if needed) */
+    background-image: url("web-content/images/home/atc.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
