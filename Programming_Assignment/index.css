@@ -16,25 +16,38 @@ body,
     display: flex;
     align-items: stretch;
     background-image: url("web-content/images/home/bg_head2.png");
+    
 }
 
 .logo {
-    width: 25%;
-    display: flex;
+    background-image: url("web-content/images/home/logo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
     align-items: center;
+    width: 25%;
+    
 }
 
+
 .slogan {
+    font-family: 'Script MT';
     width: 10%;
-    font-size: 30px;
+    font-size: 2vw;
     border: 2px solid;
+    align-content: center;
+    align-items: center;
 }
 
 .banner_img {
-    width: 40%;
-    display: flex;
+    background-image: url("web-content/images/home/healthHeader2.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 30%;
+    
     align-items: center;
-    padding-left: 30px;
+    
 }
 
 .logo_img,
@@ -42,22 +55,34 @@ body,
     max-height: 100%;
     width: auto;
     object-fit: contain;
+    display: flex;
 }
+
+.logo_img,
+._banner_img,
+.slogan
+{
+    padding-bottom: 2%;
+}
+
 
 /* MENU BAR --------------------------------------------------------------*/
 
 .menu_bar {
-    width: 100%;
+    width: 80%;
     z-index: 1;
     display: flex;
     margin-left: auto;
     margin-right: auto;
+    
 }
+
+
 
 .menu {
     font-family: arial;
     font-weight: bold;
-    font-size: 1vw;
+    font-size: 1.2vw;
     color: white;
     border: 2px solid rgb(0,0,0);
     /*padding-left: 1em;*/
@@ -86,16 +111,15 @@ body,
 
 /* LEFT SIDE DIV --------------------------------------*/
 .content {
-    display: inline-flex;
-    align-items: stretch;
-    width: 100%;
-    height: 100%;
+    display: flex;
+    min-height: 70vh;
 }
 
 .left_side {
     width: 25%;
     flex-direction: row;
     align-content: center;
+    justify-content: center;
     padding:5%;
     height: auto;
     
@@ -106,41 +130,57 @@ body,
     border: 2px solid;
     background-color: white;
     width: 100%;
-    height: 70%;
-    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: center;
+    
 }
 
-.left_img ceo_msg health_rec current_events {
-    padding: 5%;
-    padding-left: 20%
+.current_events,
+.ceo_msg,
+.health_rec {
+    flex: 1;
+    
+    padding: 5%;/*
+    padding-bottom:5%;
+    padding-left: 10%;
+    padding-right: 10%;*/
+    padding-left: 7%;
+    background-position: center;
+
+    width: 70%;
+    height:70%;
 }
 
 .current_events {
     background-image: url("web-content/images/home/healthHeader3.jpg");
-    height: 33%;
-    width: 33%;
-    padding: 5%;
+   
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
     
 }
 
+.current_events,.ceo_msg,
+.health_rec a {
+    font-size: 1.6vw;
+    font-family: 'Script MT';
+    
+}
+
 .ceo_msg {
     background-image: url("web-content/images/home/healthHeader4a.jpg");
-    height: 33%;
-    width: 33%;
-    padding: 5%;
+    
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
+    
 }
 
 .health_rec {
     background-image: url("web-content/images/home/recipes.jpg");
-    height: 33%;
-    width: 33%;
-    padding: 5%;
+    
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -176,11 +216,18 @@ body,
 .center_txt {
     padding: 2%;
     background-color: white;
+    font-size: 1.2vw;
+    font-weight: bold;
 }
 
 .cen_border {
     border: 2px solid;
     
+}
+
+.caption {
+    text-align: center;
+    font-size: 1vw;
 }
 
 
@@ -189,9 +236,12 @@ body,
         width: 20%;
         padding: 5%;
         height: auto;
-        
-        
-   
+        font-size: 1.2vw;     
+}
+
+.right_side_head{
+    font-size: 1.6vw;
+    font-weight: bold;
 }
 
 .right_div {
