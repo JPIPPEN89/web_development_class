@@ -31,11 +31,12 @@ table {
 
 .atc {
     display: inline-block;
-    width: 25%; /* scales with parent */
-    max-width: 200px; /* prevents it from getting huge */
-    aspect-ratio: 3 / 1; /* maintain shape (adjust ratio if needed) */
+    width: 20%;
+    max-width: 200px;
+    aspect-ratio: 3 / 1;
     background-image: url("web-content/images/home/atc.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
+    border: none;
 }

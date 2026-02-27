@@ -94,6 +94,7 @@
   <ItemGroup>
     <Content Include=".gitignore" />
     <Content Include="books.css" />
+    <Content Include="cart.html" />
     <Content Include="checkout.html" />
     <Content Include="daniel.html" />
     <Content Include="exercise.html" />
@@ -105,6 +106,7 @@
     <Content Include="kids.html" />
     <Content Include="mama.html" />
     <Content Include="parenting.html" />
+    <Content Include="shopping_cart.js" />
     <Content Include="soul.html" />
     <Content Include="store_index.html" />
     <Content Include="web-content\images\checkout\amex.jpg" />
