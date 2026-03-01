@@ -110,6 +110,7 @@
     <Content Include="soul.html" />
     <Content Include="store_index.html" />
     <Content Include="web-content\images\checkout\amex.jpg" />
+    <Content Include="web-content\images\checkout\checkout.gif" />
     <Content Include="web-content\images\checkout\discover.jpg" />
     <Content Include="web-content\images\checkout\mc.jpg" />
     <Content Include="web-content\images\checkout\visa.jpg" />

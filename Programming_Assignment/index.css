@@ -251,3 +251,18 @@ body,
     padding-bottom: 3%;
     background-color: white;
 }
+
+
+/*Cart.html */
+.checkout_button {
+    /*background-image: url("web-content/images/checkout/checkout.gif"); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 80%;*/
+    
+}
+
+.checkout {
+    justify-content: center;
+}

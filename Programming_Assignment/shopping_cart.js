@@ -1,5 +1,5 @@
 ﻿function review_cart() {
-    if (document.cookie == 0) {
+    if (document.cookie == "") {
         window.alert("Empty Cart - Please Buy Something First");
 
     }
@@ -17,7 +17,7 @@ function add_item() {
         var key = document.getElementById("name").innerText;
         var qty = document.getElementById("qty").value;
         var img = document.getElementById("image").src;
-        var price = document.getElementById("price").innerText.slice('$');
+        var price = document.getElementById("price").innerText;
 
         var value = qty + '|' + img + '|' + price;
 
@@ -41,8 +41,8 @@ function showCart() {
 
     var arr = document.cookie.split(";")
 
-    document.getElementById("cart_title").innerHTML = "<table><tr> <td>Catalog #</td> <td>Item</td> " +
-        "<td>Price</td> <td>Quantity</td> <td>Total<td></tr>";
+    var code = "<table border=\"2\"><tr> <td>Catalog #</td> <td>Item</td> " +
+        "<td>Price</td> <td>Quantity</td> <td>Total</td></tr>";
                                                 
 
                                                     
@@ -53,7 +53,7 @@ function showCart() {
         // splitting the cookie by its delimiters
         var arr2 = arr[i].split("=");
         var title = arr2[0];
-        var cook = arr[1].split("|")
+        var cook = arr2[1].split("|");
 
         // parsing through the array to get the informationw
         for (j = 0; j < cook.length; j++) {
@@ -62,19 +62,20 @@ function showCart() {
                 var quantity = cook[j];
             }
             else if (j == 1) {
-                var image = cook[j].substring(23, cook[j].length - 1);
+                var image = cook[j];
             }
             else if (j == 2) {
-                var price = cook[j].substring(1, cook[j].length - 1)
-                total = parseFloat(quantity) * parseFloat(price)
+                var price = cook[j].substring(1, cook[j].length);
+
+                var total = parseFloat(quantity) * parseFloat(price).toFixed(2);
             }
         }
 
-        document.getElementById("cart").innerHTML =
-            "<tr><td>" + title + "</td> <td>$" + price + "</td> <td>" + quantity +
-            "</td> <td>" + total + "</td></tr>"
+        code +=
+            "<tr><td><h3>" + title + "</h3><img src=\"" + image + "\"/></td> <td>$" + price +
+            "</td> <td>" + quantity + "</td> <td>$" + total + "</td></tr>";
                         
     } 
-    document.getElementById("cart").innerHTML += "</table>"
+    document.getElementById("cart").innerHTML = code + "</table>";
 
 }
